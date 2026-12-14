@@ -1,0 +1,262 @@
+[
+  {
+    "split": "75-25_s0",
+    "n_seen": 75,
+    "n_unseen": 25,
+    "oracle_loc_f1_seen": 0.7646,
+    "recall1_seen": 0.4919,
+    "recall5_seen": 0.8678,
+    "n_gt_seen": 2413,
+    "oracle_loc_f1_unseen": 0.6521,
+    "recall1_unseen": 0.2646,
+    "recall5_unseen": 0.5781,
+    "n_gt_unseen": 1043,
+    "e2e_map": {
+      "seen": 27.758,
+      "unseen": 22.183,
+      "all": 26.364
+    },
+    "oracle_map": {
+      "seen": 31.838,
+      "unseen": 27.246,
+      "all": 30.69
+    },
+    "seed": 0,
+    "seen_val_f1": 0.8062,
+    "sec": 321.3
+  },
+  {
+    "split": "75-25_s1",
+    "n_seen": 75,
+    "n_unseen": 25,
+    "oracle_loc_f1_seen": 0.7722,
+    "recall1_seen": 0.3643,
+    "recall5_seen": 0.7648,
+    "n_gt_seen": 2687,
+    "oracle_loc_f1_unseen": 0.6916,
+    "recall1_unseen": 0.2913,
+    "recall5_unseen": 0.6359,
+    "n_gt_unseen": 769,
+    "e2e_map": {
+      "seen": 28.831,
+      "unseen": 23.915,
+      "all": 27.602
+    },
+    "oracle_map": {
+      "seen": 32.548,
+      "unseen": 28.66,
+      "all": 31.576
+    },
+    "seed": 1,
+    "seen_val_f1": 0.806,
+    "sec": 497.5
+  },
+  {
+    "split": "75-25_s2",
+    "n_seen": 75,
+    "n_unseen": 25,
+    "oracle_loc_f1_seen": 0.7676,
+    "recall1_seen": 0.3888,
+    "recall5_seen": 0.8165,
+    "n_gt_seen": 2703,
+    "oracle_loc_f1_unseen": 0.7097,
+    "recall1_unseen": 0.4236,
+    "recall5_unseen": 0.7875,
+    "n_gt_unseen": 753,
+    "e2e_map": {
+      "seen": 29.988,
+      "unseen": 21.774,
+      "all": 27.934
+    },
+    "oracle_map": {
+      "seen": 33.344,
+      "unseen": 27.356,
+      "all": 31.847
+    },
+    "seed": 2,
+    "seen_val_f1": 0.8049,
+    "sec": 512.4
+  },
+  {
+    "split": "75-25_s3",
+    "n_seen": 75,
+    "n_unseen": 25,
+    "oracle_loc_f1_seen": 0.7482,
+    "recall1_seen": 0.4711,
+    "recall5_seen": 0.8445,
+    "n_gt_seen": 2598,
+    "oracle_loc_f1_unseen": 0.6389,
+    "recall1_unseen": 0.3741,
+    "recall5_unseen": 0.5956,
+    "n_gt_unseen": 858,
+    "e2e_map": {
+      "seen": 26.443,
+      "unseen": 24.372,
+      "all": 25.925
+    },
+    "oracle_map": {
+      "seen": 29.502,
+      "unseen": 29.61,
+      "all": 29.529
+    },
+    "seed": 3,
+    "seen_val_f1": 0.7913,
+    "sec": 457.0
+  },
+  {
+    "split": "75-25_s4",
+    "n_seen": 75,
+    "n_unseen": 25,
+    "oracle_loc_f1_seen": 0.8006,
+    "recall1_seen": 0.5113,
+    "recall5_seen": 0.8492,
+    "n_gt_seen": 2427,
+    "oracle_loc_f1_unseen": 0.607,
+    "recall1_unseen": 0.2906,
+    "recall5_unseen": 0.6288,
+    "n_gt_unseen": 1029,
+    "e2e_map": {
+      "seen": 29.747,
+      "unseen": 18.736,
+      "all": 26.994
+    },
+    "oracle_map": {
+      "seen": 34.053,
+      "unseen": 22.388,
+      "all": 31.137
+    },
+    "seed": 4,
+    "seen_val_f1": 0.8314,
+    "sec": 427.1
+  },
+  {
+    "split": "75-25_s5",
+    "n_seen": 75,
+    "n_unseen": 25,
+    "oracle_loc_f1_seen": 0.7267,
+    "recall1_seen": 0.4308,
+    "recall5_seen": 0.8347,
+    "n_gt_seen": 2716,
+    "oracle_loc_f1_unseen": 0.6783,
+    "recall1_unseen": 0.4324,
+    "recall5_unseen": 0.7459,
+    "n_gt_unseen": 740,
+    "e2e_map": {
+      "seen": 28.516,
+      "unseen": 22.858,
+      "all": 27.102
+    },
+    "oracle_map": {
+      "seen": 30.671,
+      "unseen": 27.566,
+      "all": 29.895
+    },
+    "seed": 5,
+    "seen_val_f1": 0.7796,
+    "sec": 505.9
+  },
+  {
+    "split": "75-25_s6",
+    "n_seen": 75,
+    "n_unseen": 25,
+    "oracle_loc_f1_seen": 0.7878,
+    "recall1_seen": 0.4668,
+    "recall5_seen": 0.84,
+    "n_gt_seen": 2468,
+    "oracle_loc_f1_unseen": 0.6726,
+    "recall1_unseen": 0.416,
+    "recall5_unseen": 0.7318,
+    "n_gt_unseen": 988,
+    "e2e_map": {
+      "seen": 29.041,
+      "unseen": 23.263,
+      "all": 27.597
+    },
+    "oracle_map": {
+      "seen": 33.255,
+      "unseen": 29.301,
+      "all": 32.266
+    },
+    "seed": 6,
+    "seen_val_f1": 0.8235,
+    "sec": 423.5
+  },
+  {
+    "split": "75-25_s7",
+    "n_seen": 75,
+    "n_unseen": 25,
+    "oracle_loc_f1_seen": 0.7628,
+    "recall1_seen": 0.3865,
+    "recall5_seen": 0.8044,
+    "n_gt_seen": 2735,
+    "oracle_loc_f1_unseen": 0.6532,
+    "recall1_unseen": 0.344,
+    "recall5_unseen": 0.6519,
+    "n_gt_unseen": 721,
+    "e2e_map": {
+      "seen": 29.613,
+      "unseen": 22.646,
+      "all": 27.871
+    },
+    "oracle_map": {
+      "seen": 33.35,
+      "unseen": 24.884,
+      "all": 31.233
+    },
+    "seed": 7,
+    "seen_val_f1": 0.7896,
+    "sec": 464.4
+  },
+  {
+    "split": "75-25_s8",
+    "n_seen": 75,
+    "n_unseen": 25,
+    "oracle_loc_f1_seen": 0.7309,
+    "recall1_seen": 0.3087,
+    "recall5_seen": 0.7582,
+    "n_gt_seen": 2796,
+    "oracle_loc_f1_unseen": 0.6808,
+    "recall1_unseen": 0.4258,
+    "recall5_unseen": 0.6727,
+    "n_gt_unseen": 660,
+    "e2e_map": {
+      "seen": 26.988,
+      "unseen": 21.915,
+      "all": 25.72
+    },
+    "oracle_map": {
+      "seen": 30.248,
+      "unseen": 26.773,
+      "all": 29.38
+    },
+    "seed": 8,
+    "seen_val_f1": 0.7788,
+    "sec": 445.2
+  },
+  {
+    "split": "75-25_s9",
+    "n_seen": 75,
+    "n_unseen": 25,
+    "oracle_loc_f1_seen": 0.7646,
+    "recall1_seen": 0.4276,
+    "recall5_seen": 0.8183,
+    "n_gt_seen": 2526,
+    "oracle_loc_f1_unseen": 0.5733,
+    "recall1_unseen": 0.2968,
+    "recall5_unseen": 0.5387,
+    "n_gt_unseen": 930,
+    "e2e_map": {
+      "seen": 30.652,
+      "unseen": 17.035,
+      "all": 27.248
+    },
+    "oracle_map": {
+      "seen": 34.504,
+      "unseen": 21.132,
+      "all": 31.161
+    },
+    "seed": 9,
+    "seen_val_f1": 0.8216,
+    "sec": 342.3
+  }
+]

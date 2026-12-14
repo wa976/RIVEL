@@ -1,0 +1,54 @@
+{
+  "tag": "75-25",
+  "n_runs": 10,
+  "agg": {
+    "oracle_loc_f1_seen": [
+      0.7626,
+      0.0217
+    ],
+    "oracle_loc_f1_unseen": [
+      0.6557,
+      0.0389
+    ],
+    "recall5_seen": [
+      0.8198,
+      0.0339
+    ],
+    "recall5_unseen": [
+      0.6567,
+      0.0749
+    ],
+    "recall1_seen": [
+      0.4248,
+      0.0599
+    ],
+    "recall1_unseen": [
+      0.3559,
+      0.063
+    ],
+    "e2e_map_seen": [
+      28.7577,
+      1.2824
+    ],
+    "e2e_map_unseen": [
+      21.8697,
+      2.1741
+    ],
+    "e2e_map_all": [
+      27.0357,
+      0.7488
+    ],
+    "oracle_map_seen": [
+      32.3313,
+      1.6122
+    ],
+    "oracle_map_unseen": [
+      26.4916,
+      2.7022
+    ],
+    "oracle_map_all": [
+      30.8714,
+      0.9323
+    ]
+  }
+}

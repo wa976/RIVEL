@@ -1,0 +1,6 @@
+transformers>=4.57
+accelerate
+bitsandbytes
+qwen-omni-utils
+google-genai
+soundfile
