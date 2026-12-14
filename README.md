@@ -1,21 +1,70 @@
-# RIVEL: Target-Rival Contrast for Open-Vocabulary Audio-Visual Event Localization
+<h1 align="center">RIVEL: Target-Rival Contrast for<br>Open-Vocabulary Audio-Visual Event Localization</h1>
 
-Official code for the AAAI 2027 paper by Seunggyu Jeong and Seong-Eun Kim.
+<p align="center">Seunggyu Jeong and Seong-Eun Kim</p>
 
-RIVEL first retrieves a target class for the video. At each one-second segment,
-it compares the target with the highest-scoring rival classes, and a temporal
-decoder turns the comparison into one score that decides between the target and
-background.
+<p align="center">
+  <a href="#citation"><img src="https://img.shields.io/badge/AAAI-2027-1f5fa8" alt="AAAI 2027"></a>
+  <a href="https://github.com/wa976/RIVEL/releases"><img src="https://img.shields.io/badge/checkpoints-v1.0-3f9542" alt="Checkpoints"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-CC%20BY--NC--SA%204.0-8a8d91" alt="License"></a>
+</p>
 
-## Results on OV-AVEBench (test)
+<p align="center">
+  <img src="assets/example.png" width="820" alt="RIVEL output on a playing bassoon clip">
+</p>
 
-Mean ± standard deviation over seeds 123, 456, and 789.
+A test clip of *playing bassoon*, a class not seen in training, with the output of
+RIVEL (seed 123). The player is in view the whole time but silent for the first
+four seconds. RIVEL compares the retrieved class with its closest rivals in every
+second. A positive score τ favors the class and a negative one favors background.
+
+## Method
+
+<p align="center">
+  <img src="assets/overview.png" width="820" alt="Overview of RIVEL">
+</p>
+
+Stages 1 to 3 retrieve one target class for the video from frozen ImageBind
+features. Stage 4 picks the highest-scoring rival classes, and a temporal decoder
+turns the target-rival comparison into one score per second.
+
+## Results
+
+<p align="center">
+  <img src="assets/results.png" width="700" alt="Avg of all methods on the OV-AVEBench test set">
+</p>
+
+RIVEL on the test set, mean ± standard deviation over seeds 123, 456, and 789:
 
 | | Acc | Seg-F1 | Eve-F1 | Avg |
 |---|---:|---:|---:|---:|
 | Seen | 77.9 ± 0.3 | 71.8 ± 0.1 | 69.3 ± 0.1 | 73.0 ± 0.2 |
 | Unseen | 66.4 ± 0.8 | 59.6 ± 0.7 | 55.5 ± 0.8 | 60.5 ± 0.8 |
 | Total | 69.7 ± 0.5 | 63.1 ± 0.5 | 59.5 ± 0.6 | 64.1 ± 0.5 |
+
+<details>
+<summary>Seen and unseen Avg of all methods</summary>
+
+| Method | Seen | Unseen | Total |
+|---|---:|---:|---:|
+| *Training-free* | | | |
+| Video-LLaMA2 | 40.9 | 38.6 | 39.3 |
+| Qwen3-Omni † | 51.0 | 55.4 | 54.1 |
+| Gemini 3 Flash † | 55.8 | **61.5** | 59.8 |
+| CLIP&CLAP | 41.6 | 41.8 | 41.7 |
+| ImageBind (TF) | 45.5 | 47.0 | 46.6 |
+| AV²A † | 44.3 | 48.0 | 46.9 |
+| AV²A (IB) † | 51.1 | 55.7 | 54.4 |
+| *Fine-tuning* | | | |
+| CMRA | 59.4 | 31.1 | 39.2 |
+| AVEL | 65.4 | 34.0 | 42.9 |
+| PSP | 67.7 | 28.7 | 39.9 |
+| MM-Pyramid | 68.6 | 29.9 | 41.2 |
+| ImageBind (FT) | 62.9 | 55.8 | 57.8 |
+| RIVEL | **73.0** | 60.5 | **64.1** |
+
+† Our runs. The other baselines are from the OV-AVEBench paper.
+
+</details>
 
 ## Setup
 
