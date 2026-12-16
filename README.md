@@ -3,7 +3,9 @@
 <p align="center">Seunggyu Jeong and Seong-Eun Kim</p>
 
 <p align="center">
+  <a href="https://arxiv.org/abs/2612.24100"><img src="https://img.shields.io/badge/arXiv-2612.24100-b31b1b" alt="arXiv"></a>
   <a href="#citation"><img src="https://img.shields.io/badge/AAAI-2027-1f5fa8" alt="AAAI 2027"></a>
+  <a href="https://wa976.github.io/projects/rivel-aaai2027/"><img src="https://img.shields.io/badge/project-page-0f766e" alt="Project page"></a>
   <a href="https://github.com/wa976/RIVEL/releases"><img src="https://img.shields.io/badge/checkpoints-v1.0-3f9542" alt="Checkpoints"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-CC%20BY--NC--SA%204.0-8a8d91" alt="License"></a>
 </p>
@@ -99,6 +101,10 @@ into `checkpoints/`. Each run stores seed S at
 `options.json` it was trained with.
 
 ## Training and evaluation
+
+Table, figure and section numbers below follow the paper. The
+[arXiv version](https://arxiv.org/abs/2612.24100) includes the technical appendix,
+where Supp. Table N appears as Table N+4.
 
 ```bash
 bash scripts/train.sh                  # RIVEL, three seeds -> checkpoints/rivel
